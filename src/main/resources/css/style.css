@@ -1,0 +1,137 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+    -fx-font-family: "Segoe UI";
+}
+
+.root-container {
+    -fx-background-color: transparent;
+}
+
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 0 0 8 0;
+}
+
+.campo {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-font-size: 13px;
+    -fx-text-fill: #0f172a;
+    -fx-prompt-text-fill: #64748b;
+}
+
+.campo:focused {
+    -fx-border-color: #2563eb;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.15), 8, 0.2, 0, 0);
+}
+
+.button {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 10 16 10 16;
+}
+
+.botao-primario {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.botao-primario:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.botao-secundario {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #0f172a;
+}
+
+.botao-secundario:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.botao-acao {
+    -fx-background-color: #0f766e;
+    -fx-text-fill: white;
+}
+
+.botao-acao:hover {
+    -fx-background-color: #115e59;
+}
+
+.botao-remover {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+
+.botao-remover:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 12;
+    -fx-padding: 4;
+}
+
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 12.5px;
+    -fx-border-color: transparent;
+    -fx-padding: 8;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #eff6ff;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #bfdbfe;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: #0f172a;
+}
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #94a3b8;
+    -fx-background-radius: 10;
+}
+
+.label {
+    -fx-text-fill: #0f172a;
+}

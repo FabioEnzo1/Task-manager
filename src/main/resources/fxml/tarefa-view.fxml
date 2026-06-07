@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.TarefaController"
+      spacing="12"
+      prefWidth="900"
+      prefHeight="650"
+      stylesheets="@../css/style.css"
+      styleClass="root-container">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="TaskManager" styleClass="titulo"/>
+
+    <TextField fx:id="txtTitulo"
+               promptText="Título"
+               styleClass="campo"/>
+
+    <TextArea fx:id="txtDescricao"
+              promptText="Descrição"
+              prefRowCount="3"
+              wrapText="true"
+              styleClass="campo"/>
+
+    <HBox spacing="10">
+        <Button text="Salvar"
+                onAction="#salvarTarefa"
+                styleClass="botao-primario"/>
+
+        <Button text="Atualizar lista"
+                onAction="#carregarTarefas"
+                styleClass="botao-secundario"/>
+    </HBox>
+
+    <TableView fx:id="tblTarefas"
+               VBox.vgrow="ALWAYS"
+               styleClass="tabela">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colTitulo" text="Título" prefWidth="180"/>
+            <TableColumn fx:id="colDescricao" text="Descrição" prefWidth="360"/>
+            <TableColumn fx:id="colConcluida" text="Concluída" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Concluir selecionada"
+                onAction="#concluirSelecionada"
+                styleClass="botao-acao"/>
+
+        <Button text="Editar selecionada"
+                onAction="#editarSelecionada"
+                styleClass="botao-acao"/>
+
+        <Button text="Remover selecionada"
+                onAction="#removerSelecionada"
+                styleClass="botao-remover"/>
+    </HBox>
+
+</VBox>
